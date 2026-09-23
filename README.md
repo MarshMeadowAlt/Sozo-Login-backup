@@ -1,3 +1,5 @@
+Please Note: This repo may have moved..
+
 # Sozo Login
 
 A Kotlin Android application for authenticating into the Sozo ecosystem. The project is structured as a modern Jetpack app with navigation, GraphQL data access, Firebase integration, persistent user settings, and QR-based sign-in flows.
