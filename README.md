@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Sozo-Login](https://github.com/MarshMeadow/Sozo-Login)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 Please Note: This repo may have moved..
 
 # Sozo Login
